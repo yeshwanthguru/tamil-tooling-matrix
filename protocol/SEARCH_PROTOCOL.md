@@ -4,8 +4,8 @@ Run everything on **one fixed date** and write that date at the top of `screenin
 Record every query, even ones that return nothing.
 
 ## Sources
-1. ACL Anthology (anthology search), Google Scholar, arXiv (cs.CL, cs.SD, eess.AS)
-2. GitHub, Hugging Face (models and datasets), PyPI
+1. OpenAlex (https://api.openalex.org/works?search=...), which indexes the ACL Anthology and arXiv and gives repeatable counts. Google Scholar blocks automated queries and its counts are not reproducible, so it is not used for the logged search.
+2. GitHub repository search (sorted by stars) and Hugging Face models (keyword `tamil` filtered by task: automatic-speech-recognition, text-to-speech, token-classification, translation, image-to-text, text-generation)
 3. AI4Bharat, Bhashini, Tamil Virtual Academy, INFITT, Sarvam, university language labs
 4. Reference lists of the surveys in Section 3 (Tissera & Saadhiq 2025, BhashaSutra 2026, Rajendran et al. 2023, Sarveswaran 2024)
 
@@ -26,6 +26,7 @@ For each layer: one general query (what the world uses) and one Tamil query.
 | 10 Heritage and fieldwork | epigraphy deep learning; manuscript collation; language documentation software | Tamil epigraphy; Tamil manuscript digitisation |
 
 ## Screening
+- Screen the top 10 results per source per query.
 - Read titles and descriptions; keep a record only if it names a usable tool (code, binary, model or service).
 - Apply the inclusion rules in Section 4.1: public release, usable documentation, and either widely used for its layer or claims Tamil/Indic support. Exclude paper-only systems and tools abandoned before 2018 with no Tamil use.
 - Log a reason for every exclusion.

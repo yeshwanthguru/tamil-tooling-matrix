@@ -61,6 +61,7 @@ OCR and documents,Kraken / eScriptorium,HTR toolkit,adaptable,documentation,Apac
 OCR and documents,open-tamil txt2unicode,legacy font converter,works,documentation,MIT,Converts 25 legacy Tamil encodings to Unicode,unknown fonts,low,tier 2,https://github.com/Ezhil-Language-Foundation/open-tamil
 OCR and documents,Azure AI Vision Read,commercial OCR,works,documentation,commercial,Tamil listed for printed-text OCR,"cost, privacy; historical scripts",low,tier 3,https://learn.microsoft.com/azure/ai-services/computer-vision/language-support
 OCR and documents,Sarvam Vision,document VLM,partial,documentation,not stated; check before use,3B model for OCR and document parsing in Indian languages (2026); no independent Tamil evaluation yet,new; untested on Tamil layouts,medium,tier 3,https://www.sarvam.ai/models
+OCR and documents,OCR Tamil (ocr_tamil),open OCR package,partial,documentation,see source,"Open Python package for Tamil text detection and recognition, actively maintained (2026); no published evaluation found",untested on our scans; layout,low,tier 2,https://github.com/gnana70/tamil_ocr
 OCR and documents,Palm-leaf manuscript OCR,tool,missing,documentation,—,Only research prototypes and small datasets (e.g. 262-image THPLMD),"degradation, ligatures",high,tier 3,—
 OCR and documents,Tamil-Brahmi / inscription OCR,tool,missing,documentation,—,Research prototypes; first open stone-inscription dataset in 2026,"degraded stone, script change",high,tier 3,—
 Translation,IndicTrans2,MT model,works,documentation,MIT,All 22 scheduled languages incl. Tamil (Gala et al. 2023),colloquial input,low,tier 1,https://github.com/AI4Bharat/IndicTrans2
@@ -74,7 +75,8 @@ Evaluation,MILU,benchmark,works,documentation,CC BY 4.0,"7,059 Tamil multiple-ch
 Evaluation,lm-evaluation-harness,harness,adaptable,documentation,MIT,Few Tamil tasks built in; new ones must be added,task coverage,low,tier 2,https://github.com/EleutherAI/lm-evaluation-harness
 Evaluation,chrF (sacreBLEU),metric,works,documentation,Apache-2.0,Character n-grams suit agglutinative output,—,low,tier 3,https://github.com/mjpost/sacrebleu
 Evaluation,BLEU (word level),metric,partial,documentation,Apache-2.0,Penalises correct but differently segmented Tamil words,agglutination,low,tier 3,https://github.com/mjpost/sacrebleu
-Evaluation,Tamil grammatical minimal-pair benchmark,benchmark,missing,documentation,—,None found in our search,—,medium,tier 3,—
+Evaluation,Tamil grammatical minimal pairs (LINDSEA in SEA-HELM),diagnostic benchmark,partial,documentation,CC BY-SA 4.0,LINDSEA includes Tamil minimal pairs and other linguistic diagnostics (Leong et al. 2023; Susanto et al. 2025); coverage of Tamil phenomena is limited,few phenomena; sandhi and case not covered in depth,medium,tier 3,https://github.com/aisingapore/SEA-HELM
+Evaluation,ILAKKANAM,benchmark,works,documentation,see source,"820 questions from Sri Lankan school Tamil examinations, annotated under five linguistic categories (Varsha et al. 2026)",Sri Lankan curriculum only; multiple choice,low,tier 3,https://aclanthology.org/2026.chipsal-1.17/
 Interfaces,Tamil 99 / InScript keyboards,input standard,works,documentation,OS-provided,Government-approved layouts in major OSes,—,low,tier 3,see source
 Interfaces,Keyman Tamil99,input method,works,documentation,MIT,Cross-platform Tamil99 implementation,—,low,tier 3,https://keyman.com
 Interfaces,NVDA + eSpeak NG Tamil,screen reader,partial,documentation,GPL-2.0,Reads Tamil; voice quality limits long listening,prosody,medium,tier 2,https://www.nvaccess.org
