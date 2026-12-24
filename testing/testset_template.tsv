@@ -1,0 +1,6 @@
+id	register	text	reference
+F001	formal	(formal written Tamil sentence from a licence-compatible source)
+C001	colloquial	(colloquial written Tamil sentence)
+M001	codemixed	(Tamil-English code-mixed sentence in Tamil script)
+R001	romanized	(the same kind of sentence typed in Latin letters)	(expected Tamil-script form)
+V001	verse	(classical verse line, out of copyright)

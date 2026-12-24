@@ -1,0 +1,2 @@
+tool,item_id,register,error_present,error_cause,note
+example-tool,F001,formal,yes,sandhi,"split ""..."" wrongly at a sandhi boundary"
