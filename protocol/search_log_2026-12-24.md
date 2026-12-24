@@ -1,15 +1,16 @@
-# Logged search, first pass (24 December 2026)
+# Logged search (24 December 2026)
 
 Sources: OpenAlex works search, GitHub repository search (sorted by stars), Hugging Face models (keyword "tamil" by task).
 Top 10 results screened per source per query. Counts are the totals each service reported on this date.
 
 ## Outcome
 - Tamil-specific queries covered: transliteration, romanized LID, morphological analyser, spell checker, dependency parser, NER, speech recognition, text to speech, OCR, palm-leaf manuscripts, inscriptions, machine translation, grammar checker, benchmark, keyboard, epigraphy, corpus, manuscript digitisation (GitHub).
-- General queries run so far: Unicode text normalisation library, language identification toolkit. The remaining general queries are still to be run.
-- New tools added to the matrix: OCR Tamil (gnana70/tamil_ocr); ILAKKANAM benchmark.
+- All 34 queries run on GitHub; 32 of 34 in OpenAlex (screen reader text to speech and Tamil manuscript digitisation hit rate limits - rerun); 6 Hugging Face task searches. 626 records screened.
+- New tools added to the matrix: OCR Tamil (gnana70/tamil_ocr); ILAKKANAM benchmark; indic-numtowords (AI4Bharat); LanguageTool Tamil module.
 - Rating changed: Tamil grammatical minimal pairs, missing -> partial (LINDSEA in SEA-HELM includes Tamil minimal pairs).
 - Text corrected: machine-readable Tamil inscriptions exist (DHARMA EpiDoc editions; DASI), though not as a model training set.
 - Noted, not rated (research prototypes or student projects, no maintained release): Tamil grammar/spell checkers on GitHub; inscription and palm-leaf recognisers (2024-2026); TamilTok tokenizer (DravidianLangTech 2026); contextual Tamil spelling and grammar correction (arXiv 2026); Tamil OCR benchmarks (LTG-UoJ; ICTer 2026).
+- Candidates noted for a later version: GlotCC corpus pipeline; IMS-Toucan multilingual TTS; Churro historical OCR; UDapter parser; Google-TTS-for-NVDA add-on; W3C Tamil Gap Analysis (cited).
 - To check: Mukesh-Ailaysa/Tamil-Normalization (possible text normaliser; page could not be read).
 
 ## Raw results
@@ -82,3 +83,58 @@ GH total 26: Vivek0712/ezhuthu(3) | tharik1305/Kallvettu(2) | srajma/pramana-dat
 ## L4 Tamil corpus
 GH total 82: psankar/korkai(22,2020, corpus builder from blogs/wikipedia) | nlpcuom/English-Tamil-Parallel-Corpus(16,2021) | ajithalbus/TamilCorpus(12,2020, 58M words) | neechalkaran/Tamil-corpus(12,2023) | sajeevan16/tamil-songs-corpus(9) | VivekVinushanth/TamilSongsLyricsCorpus(8) | bharathichezhiyan/TamilMixSentiment(7,2021, DravidianCodeMix origin) | velkadamban/Tamil-Corpus(6,2024) | Tamil-Virtual-Academy/Tamil-Annotated-Corpus(5,2022) | aaivu/Tamizhi-Net-OCR(5)
 ## L9 OA Tamil grammar checker total 317: Sandhi-based grammar checker 2013 Shodhganga; Spell checker iPhone 2019; Tamil learning platform children 2026; NLP spell checker 2020; Survey spell checker 2022; NN error handler 2022 NCA; Chunk-based grammar checker 2011; NLP tools for Tamil grammar teaching 2010; Contextual Tamil spelling+grammar correction seq2seq transformers 2026 arXiv (research prototype); Morphology and Syntax of Tamil 2024 arXiv
+
+
+## Raw results, general queries and remaining Tamil queries
+
+## L2 morphological analyser toolkit (general)
+GH total 3: ElisabethKugler/GliaMorph(5, biology - irrelevant) | tonyjurg/morphkit(0, Greek Morpheus interface) | nateharnett/ABCD_BrainDeviation_Analysis(0, irrelevant)
+OA total 100353: Sanskrit functional toolkit 2005 JFP; Morfessor 2.0 2014 (in matrix); FinnPos 2015 LRE; Juman++ 2018 EMNLP; Arabic FST toolkit 2013; microRNA insects 2016 (irrelevant); K'iche' analyser 2021; raxmlGUI 2020 (irrelevant); Bengali analyser 2009; IceNLP 2007
+## L2 spell checker framework (general)
+GH total 17: geniot/jortho(5,2021) | Mohdwajtech/spellCorrect(1) | Mo-Zeini/SpellChecker(1) | jcierpial/Scheme-Spell-Checker(1,2013) | jcierpial/OpenMP-Spell-Checker(1,2013) | Sonic-DE/sonic-frameworks-spell-check(0,2026) | vbuzzano/play-spellchecker(0,2013, aspell) | dipsscor/MicrosoftBotSpellChecker(0) | joeLotfy/Spell-Checker-Website(0) | shaharoded/Spell-Checker-NLP-Project(0)
+OA total 7095: Malay blogs 2013; Spell Checker 2022; Persian context-sensitive 2010; vocabulary+morphology 2018; Konkani 2025; Arabic 2024; CET Designer 2016; Indonesian review 2022; Amazigh 2021; UMLS vaccine 2007
+## L3 multilingual dependency parser toolkit (general; GitHub query run without "toolkit", which returned 0 with it)
+GH total 25: andre-martins/TurboParser(117,2019) | citiususc/Linguakit(63,2024, no Tamil) | ahmetustun/udapter(31,2022, typology adapters, zero-shot to unseen languages) | jujbob/multilingual-bist-parser(8,2017) | crux82/u-deppllama(7,2024) | mcoavoux/wiki_parse(4) | KoichiYasuoka/MultiCOMBO(4,2025) | Chung-I/maml-parsing(3) | pushpendrapratap/...(2,2016) | TurkuNLP/conll17-system(2,2017)
+OA total 8385: Trankit 2021 (in matrix); Typological delexicalised parsing 2019; Fast lightweight multilingual parsing 2017; Seq2seq parsing 2018; Stanza 2020 (in matrix); DELTA 2026; UDapter 2022; Multilingual semantic parsing 2017; Data augmentation low-resource parsing 2025; Tweets into UD 2018
+## L3 named entity recognition toolkit (general)
+GH total 59: liu-nlper/NER-LSTM-CRF(347,2018) | daviden1013/llm-ie(68,2026) | zmd971202/OpenNER(25,2024) | RobustNLP/TestNER(11) | marinaramalhete/nlp-toolkit(7) | johnsmithm/nertk(7) | cdliai/ottoman-ner(5) | LeeKLTW/posner(4) | jWinman91/AI-NER(3) | joan-byamugisha/RNLT(2,2015)  [none Tamil-specific]
+OA total 67431: TNNT 2021; NLP toolkits NER social media 2017; MIST 2018; TildeNER 2012; DL NER survey 2020; BiLSTM-CNN NER 2016; TaggerOne 2016; classifier combination 2003; MasakhaNER 2021; StackOverflow NER 2020
+## L4 web corpus cleaning pipeline (general)
+GH total 3: Girish011/cleaning-web-corpus(0) | Ronnakrit221/LIFZ-Corpus(0) | PranavSaluja/Web-Scraping-Tutor-(0)
+OA total 38083: Bosnian corpus 2025; Merimenga Albanian pipeline 2026; Kazakh corpus pipeline 2025; GlotCC CommonCrawl corpus+pipeline for minority languages 2024 (candidate: same class as CulturaX/OSCAR row); web page cleaning tools evaluation 2018; slWaC 2014; WAC-13 proceedings 2026; C4Corpus 2016; caWaC 2014; Bokmal-Nynorsk 2026
+## L5 speech recognition toolkit (general)
+GH total 228: modelscope/FunASR(21384,2026) | flashlight/wav2letter(6441) | wenet-e2e/wenet(5262,2026) | mravanelli/pytorch-kaldi(2405,2022) | NVIDIA/OpenSeq2Seq(1557,2021) | alumae/kaldi-gstreamer-server(1092) | freewym/espresso(939) | openspeech-team/openspeech(713) | sooftware/kospeech(636, Korean) | alphacep/vosk(505)  [same class as NeMo/ESPnet row: trainable, adaptable for Tamil]
+OA total 94194: Kaldi 2011; Pytorch-kaldi 2019; IBM Attila 2010; FunASR 2023; WeNet 2021; WeNet 2.0 2022; RASR 2011; Bavieca 2012; ASR toolkits study 2015; Espresso 2019
+## L5 text to speech toolkit (general)
+GH total 277: coqui-ai/TTS(46357,2024, company closed; community fork) | PaddlePaddle/PaddleSpeech(12703,2026) | coqui-ai/STT(2601,2024) | DigitalPhonetics/IMS-Toucan(2213,2026, multilingual TTS, many languages - candidate) | PaddlePaddle/Parakeet(629,2021) | modelscope/FunCodec(449) | wenet-e2e/wetts(417,2025) | dunky11/voicesmith(230) | rtk-ai/vox(176) | nassosoassos/sail_align(99)
+OA total 104463: ESPnet-TTS 2020; ST toolkit 2018; Sinhala TTS+spell toolkit 2024; TRESTLE 2023; browser STT guide 2026; Simulstream 2026; ESPnet-ST 2020; Amphion 2024; Kaldi 2011; FunASR 2023
+## L6 OCR engine historical documents (general; GitHub query "OCR historical documents")
+GH total 123: superlinked/VectorHub(537, deprecated, irrelevant) | ds4v/NomNaOCR(152,2024, Vietnamese Han-Nom) | stanford-oval/Churro(110,2026, historical-document OCR toolkit - candidate, same class as Kraken) | colibrisson/CHAT_models(27) | danielveresbelgium/churro-document-studio(21) | floriancochard/extract-data-from-paper(13) | muhammadsohaib60/Urdu-OCR(13) | ALucek/seb-ocr(12) | danielveresbelgium/Scriptum-Studio(11) | Paullllllllllllllllll/ChronoTranscriber(9)
+OA total 9494: GT4HistOCR 2018 (x2 duplicate); OCR postediting tool 2020; Post-OCR survey 2021; OCR engine training 2019; MLLMs for historical OCR 2025; Tesseract vs ABBYY 2012; OCR garbage 2011; OCR quality assessment 2015; Adaptive OCR engine selection 2026
+## L7 machine translation toolkit (general)
+GH total 68: THUNLP-MT/THUMT(707,2022) | moses-smt/giza-pp(275,2026) | prajdabre/yanmtt(180,2025, Indic-focused) | joshua-decoder/joshua(124,2016) | jiajunzhangnlp/EUREKA-MangoNMT(88) | quanpn90/NMTGMinor(82) | odashi/nmtkit(74,2017) | daormar/thot(52) | tarowatanabe/cicada(41) | kevinduh/sockeye-recipes(38)  [trainable toolkits; Tamil served by IndicTrans2/NLLB rows]
+OA total 174521: OpenNMT 2018; XNMT 2018; OpenNMT 2020; ViNMT 2021; YANMTT 2023; Sockeye 2 2020; Jane 2012; Phrasal 2010; Chaski 2010; Nematus 2017
+## L8 language model evaluation harness (general)
+GH total 194: EleutherAI/lm-evaluation-harness(14732,2026, in matrix) | bigcode-project/bigcode-evaluation-harness(1064) | dnotitia/dna-eval(105) | jayminbhan/41-llms...(101) | pfnet-research/japanese-lm-fin-harness(80) | StarTrail-org/DRPixel(45) | aibridges/RLM_Wikidata(19) | Wisedocs-AI/medical-long-context-reasoning(15) | KxSystems/q-evaluation-harness(10) | godfreyjason/lm-evaluation-harness(10, fork)
+## L9 screen reader text to speech (general)
+GH total 70: ethindp/prism(73,2026) | psdwizzard/XTTS-Read-Aloud(50) | phamhungvuong302/Google-TTS-For-NVDA(46,2026, NVDA add-on exposing Google voices - relevant to the voice-quality limit noted for Tamil screen reading) | sweetbbak/Neural-Amy-TTS(39) | tonygeb23/eleven-tts-studio(9) | Sharib20006/speechflow(9) | odilia-app/tts_subsystem(5) | atacan/speakable-text(3) | ShadowsLunarfox/Selection-Text-Reader(3) | Rakhi098/PDF-READER(3)
+OA L8 language model evaluation harness total 415951: vla-eval 2026; LLM auto-evaluate reports 2024; BLiMP-IT minimal pairs Italian 2025; AutoMedEval 2025; Diplomacy harness 2026; quant_eval 2026; LVLM bid evaluation 2025; clinical LM harness 2026; ChatGPT chem-eng education 2025; LLM systematic reviews 2023  [no Tamil-relevant tool]
+## L9 grammar checker (general)
+GH total 1889: Automattic/harper(18592,2026, English only) | languagetool-org/languagetool(15398,2026, 25+ languages; HAS A TAMIL MODULE - see below) | sanjib-sen/WebLaTex(1770) | rhysd/vim-grammarous(1118) | valentjn/vscode-ltex(905) | jxmorris12/language_tool_python(538) | drahnr/cargo-spellcheck(361) | myint/language-check(329) | wooorm/nspell(300, Hunspell-compatible) | dpelle/vim-LanguageTool(299)
+FINDING: LanguageTool lists Tamil, but notes no spell check for Tamil and that the language "isn't fully supported ... as there's nobody who actively maintains it" -> add row, rating partial.
+FINDING: W3C Tamil Gap Analysis (Group Note, 2024-07-01) on Tamil script support on the Web and in eBooks - cite in Layer 1/9.
+OA L9 grammar checker total 24347: English GC 1991; Swedish 2000; Czech prototype 1997; CoGrOO 2007; Afan Oromo 2011; Arabic GramCheck 2005; Malay 2003; Lingsoft Swedish 2000; new GC 1990; ChatGPT vs Grammarly 2023
+## L10 epigraphy deep learning (general)
+GH total 4: sommerschield/ancient-text-restoration(233,2026, Pythia code - mentioned) | ruppikha/Deciphering-Ancient-Tamil-Epigraphy...Vatteluttu(1,2024) | arjunbraj/Epigraphy-using-Deep-Learning(0, incomplete) | VasanthSRM/Epigraphy-analysis-using-deep-learning(0,2022)
+## L10 manuscript collation software (general; GitHub query "manuscript collation")
+GH total 34: KislakCenter/VisColl(56,2022, physical quire collation - different sense) | elespdn/lemm-coll(3,2016) | PatristicTextArchive/pta-collatio-plus(2,2026, local web app for textual collation) | obdurodon/CollateOS(1,2015) | ivandustin/collate(1,2021) | mrhwrn0504/Leibniz-HME-Workflow(1) | stemmatic/med(0,2019) | ivandustin/collation(0) | PQuirinius/TEI-XML-manuscript-collation(0) | stemmatic/prep(0,2025)
+OA L10 manuscript collation software total 13841: Visualizing collations 2017; Scholarly intervention automated collation 2017; VisColl 2017; CollateX + Beckett 2014 (cited); Image collation 2021; leaf segmentation 2015 (irrelevant); teiphy 2022; Visualizing collation results 2019; Automated collation digital editions 2018; biobambam 2014 (irrelevant)
+OA L10 epigraphy deep learning total 2932: Pythia 2019 (x2 duplicate); Enhancing epigraphy Tamil inscriptions DL 2024; Deep Aramaic 2024; Vatteluttu DL recognition 2025; Phoenician capsule network 2021; Digital tools in epigraphy 2026; Teaching digital epigraphy 2016; Ciriaco d'Ancona 2023; Digital epigraphy encoding 2024
+## L6/L10 Tamil manuscript (GitHub; "tamil manuscript digitisation" returned 0, so the shorter query was also run)
+GH total 27: Cyberw1ng/CNN-Based-Character-Recognition(2) | Balaji1304/Ancient-Tamil-Manuscript-Translator(1) | Murai-Labs/Ezhuthu-Jepa(1,2026, grapheme-masked JEPA research code) | cictdl/index.html(1, CICT library collection) | mahesanp/tamil_manuscript_conversion(0,2023) | sanjanak3010/Maruthulir-tamil-manuscript-restorer(0) | ghemanath-20/tamilheritage-ai(0) | TamilPalmLeafManuscriptCharacters/...(0) | Harshitha-katturajan/...(0) | karishmashaik06/OLAI-AI...(0)
+OA L10 Tamil epigraphy total 1289: Tamil epigraphy survey 1980; Scripts of Tamil epigraphy 2024; Workshop 2011; Paris seminars 2011; Offence and trial medieval epigraphy 2020; Fractional system in Tamil epigraphy 2025 (note for PRD Paper 14); Vatteluttu DL 2025; Early Tamil Epigraphy 2004; New dimensions 2012; Tamil civilization in epigraphy 2002
+OA L4 Tamil corpus total 18639: Annotated discourse corpus 2011; Balanced Tamil corpus 2025; Spoken Tamil corpus teaching 2008; Indus script reconstruction 2026 (irrelevant); corpus bank spoken language 2018; TamSiPara 2024; Narasimhan corpus 2004; ACTSEA 2019; pediatric audibility corpus 2026; Code-mixed sentiment corpus 2020
+OA L9 Tamil keyboard total 2016: Tamil keyboard layout 2013; Ergonomic Tamil keyboard 2004; film songs keyboard (irrelevant); Tamil search engine 2002; Braille-to-text 2013; Ottru Ezhuthu segmentation 2026; Tamil market dialog 2006; punctuation prediction 2021; keyboard writing skills 2015; virtual keyboard evaluation protocol 2015
+FINDING: AI4Bharat indic-numtowords (MIT) converts non-negative integers to words in 23 languages incl. Tamil; no dates, currency or ordinals -> add row (partial); normaliser row stays missing.
+FINDING: IYAL input text normalizer for Tamil (Univ. of Moratuwa) - encoding and colloquial input normalisation, not speech NSW; Uniphore neural ITN for Tamil numbers (EMNLP 2023 industry) - inverse direction, release unclear. Noted, not rated.
+NOT RUN (rate limit): OpenAlex "screen reader text to speech"; OpenAlex "Tamil manuscript digitisation".
