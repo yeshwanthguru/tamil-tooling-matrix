@@ -5,7 +5,7 @@ Top 10 results screened per source per query. Counts are the totals each service
 
 ## Outcome
 - Tamil-specific queries covered: transliteration, romanized LID, morphological analyser, spell checker, dependency parser, NER, speech recognition, text to speech, OCR, palm-leaf manuscripts, inscriptions, machine translation, grammar checker, benchmark, keyboard, epigraphy, corpus, manuscript digitisation (GitHub).
-- All 34 queries run on GitHub; 32 of 34 in OpenAlex (screen reader text to speech and Tamil manuscript digitisation hit rate limits - rerun); 6 Hugging Face task searches. 626 records screened.
+- All 34 queries run on GitHub and in OpenAlex; 6 Hugging Face task searches. 646 records screened in total.
 - New tools added to the matrix: OCR Tamil (gnana70/tamil_ocr); ILAKKANAM benchmark; indic-numtowords (AI4Bharat); LanguageTool Tamil module.
 - Rating changed: Tamil grammatical minimal pairs, missing -> partial (LINDSEA in SEA-HELM includes Tamil minimal pairs).
 - Text corrected: machine-readable Tamil inscriptions exist (DHARMA EpiDoc editions; DASI), though not as a model training set.
@@ -137,4 +137,7 @@ OA L4 Tamil corpus total 18639: Annotated discourse corpus 2011; Balanced Tamil 
 OA L9 Tamil keyboard total 2016: Tamil keyboard layout 2013; Ergonomic Tamil keyboard 2004; film songs keyboard (irrelevant); Tamil search engine 2002; Braille-to-text 2013; Ottru Ezhuthu segmentation 2026; Tamil market dialog 2006; punctuation prediction 2021; keyboard writing skills 2015; virtual keyboard evaluation protocol 2015
 FINDING: AI4Bharat indic-numtowords (MIT) converts non-negative integers to words in 23 languages incl. Tamil; no dates, currency or ordinals -> add row (partial); normaliser row stays missing.
 FINDING: IYAL input text normalizer for Tamil (Univ. of Moratuwa) - encoding and colloquial input normalisation, not speech NSW; Uniphore neural ITN for Tamil numbers (EMNLP 2023 industry) - inverse direction, release unclear. Noted, not rated.
-NOT RUN (rate limit): OpenAlex "screen reader text to speech"; OpenAlex "Tamil manuscript digitisation".
+(The two OpenAlex queries first blocked by rate limits were rerun the same day; results below.)
+
+OA L9 screen reader text to speech total 147463: Mbrola screen reader 2013; Indian language screen readers + Festival TTS 2011; Unit selection TTS for screen readers 2010; Marathi screen readers 2015; Consent documents accessibility 2025; Arabic diacritization screen readers 2022; Mongolian TTS corpus 2011; Screen Readers 2009; Bengali screen reader Festival 2011; Mathematics in screen readers 2014
+OA L10 Tamil manuscript digitisation total 342: Digitisation of palm leaf manuscripts Tamil Nadu 2012; U-Net restoration degraded Tamil palm-leaf 2026; Digitisation Indian Knowledge Traditions ethics 2026; CEA-MMSA Siddha palm leaf emotion 2025; property digitisation security 2026 (irrelevant); AI tools Tamil teaching 2026; Inscription OCR+RNN 2026; Grammar of Old Tamil 2018; Mozhi Mandapam museum 2026; Tamil satellite stanzas 2018
